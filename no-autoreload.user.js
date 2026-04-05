@@ -4,7 +4,8 @@
 // @supportURL   https://github.com/aogier/userscript-corriere.it-no-autoreload/issues
 // @updateURL    https://github.com/aogier/userscript-corriere.it-no-autoreload/raw/main/bypass-paywalls-tampermonkey.user.js
 // @downloadURL  https://github.com/aogier/userscript-corriere.it-no-autoreload/raw/main/bypass-paywalls-tampermonkey.user.js
-// @version      1.0
+// @version      1.1.0
+// @license      MIT; https://opensource.org/license/mit
 // @description  Block autoreloading on corriere.it pages
 // @author       aogier (https://github.com/aogier)
 // @match        *://*.corriere.it/*
